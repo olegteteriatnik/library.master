@@ -1,3 +1,10 @@
+# [1.4.0](https://github.com/olegteteriatnik/library.master/compare/v1.3.0...v1.4.0) (2026-05-13)
+
+
+### Features
+
+* **869d24hc9:** bootstrap NestJS backend with auth, config and library modules ([7291cda](https://github.com/olegteteriatnik/library.master/commit/7291cdab5a0bc6f2091fc5fb07f1e4e65b99719a))
+
 # [1.3.0](https://github.com/olegteteriatnik/library.master/compare/v1.2.0...v1.3.0) (2026-04-26)
 
 
